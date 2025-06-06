@@ -1,0 +1,72 @@
+[
+  {
+    "signature": "sig-001",
+    "slot": 420001,
+    "block_time": "2025-02-28T12:00:00Z",
+    "event_type": "applied",
+    "fee_payer": "WALLET_ALPHA",
+    "programs": ["spl-token", "raydium"],
+    "transfers": [
+      {
+        "mint": "USDC111111111111111111111111111111111111111",
+        "source": "WALLET_ALPHA",
+        "destination": "POOL_RAYDIUM_1",
+        "amount": 250000
+      },
+      {
+        "mint": "So11111111111111111111111111111111111111112",
+        "source": "POOL_RAYDIUM_1",
+        "destination": "WALLET_ALPHA",
+        "amount": 1200
+      }
+    ]
+  },
+  {
+    "signature": "sig-002",
+    "slot": 420010,
+    "block_time": "2025-02-28T12:01:00Z",
+    "event_type": "applied",
+    "fee_payer": "WALLET_BETA",
+    "programs": ["spl-token", "orca"],
+    "transfers": [
+      {
+        "mint": "USDC111111111111111111111111111111111111111",
+        "source": "WALLET_BETA",
+        "destination": "POOL_ORCA_9",
+        "amount": 900000
+      }
+    ]
+  },
+  {
+    "signature": "sig-003",
+    "slot": 420020,
+    "block_time": "2025-02-28T12:02:00Z",
+    "event_type": "applied",
+    "fee_payer": "WALLET_GAMMA",
+    "programs": ["spl-token", "jupiter"],
+    "transfers": [
+      {
+        "mint": "USDC111111111111111111111111111111111111111",
+        "source": "WALLET_GAMMA",
+        "destination": "WALLET_ALPHA",
+        "amount": 150000
+      }
+    ]
+  },
+  {
+    "signature": "sig-002",
+    "slot": 420021,
+    "block_time": "2025-02-28T12:02:30Z",
+    "event_type": "reverted",
+    "fee_payer": "WALLET_BETA",
+    "programs": ["spl-token", "orca"],
+    "transfers": [
+      {
+        "mint": "USDC111111111111111111111111111111111111111",
+        "source": "WALLET_BETA",
+        "destination": "POOL_ORCA_9",
+        "amount": 900000
+      }
+    ]
+  }
+]
